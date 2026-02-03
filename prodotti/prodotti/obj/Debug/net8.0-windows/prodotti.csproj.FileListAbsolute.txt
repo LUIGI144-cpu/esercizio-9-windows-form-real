@@ -1,0 +1,16 @@
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\bin\Debug\net8.0-windows\prodotti.exe
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\bin\Debug\net8.0-windows\prodotti.deps.json
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\bin\Debug\net8.0-windows\prodotti.runtimeconfig.json
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\bin\Debug\net8.0-windows\prodotti.dll
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\bin\Debug\net8.0-windows\prodotti.pdb
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\prodotti.Form1.resources
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\prodotti.csproj.GenerateResource.cache
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\prodotti.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\prodotti.AssemblyInfoInputs.cache
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\prodotti.AssemblyInfo.cs
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\prodotti.csproj.CoreCompileInputs.cache
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\prodotti.dll
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\refint\prodotti.dll
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\prodotti.pdb
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\prodotti.genruntimeconfig.cache
+C:\Users\MEDOLAGO.23186\source\repos\prodotti\prodotti\obj\Debug\net8.0-windows\ref\prodotti.dll
